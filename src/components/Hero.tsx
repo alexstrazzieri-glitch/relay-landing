@@ -52,12 +52,10 @@ export function Hero() {
 
             <div className="flex flex-wrap gap-4">
               <a
-                href={siteConfig.CALENDLY_URL}
-                target="_blank"
-                rel="noopener noreferrer"
+                href={siteConfig.MAILTO_URL}
                 className="inline-flex items-center gap-2 rounded-full bg-cyan px-7 py-3.5 text-base font-semibold text-navy hover:bg-cyan-400 transition-colors shadow-lg shadow-cyan/20"
               >
-                Book a demo
+                Get in touch
                 <ArrowRightIcon />
               </a>
               <a

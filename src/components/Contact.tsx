@@ -32,9 +32,9 @@ export function Contact() {
             to delegation logistics?
           </h2>
           <p className="text-slate-400 text-lg leading-relaxed mb-10 max-w-xl mx-auto">
-            If you&apos;re organizing a sport event and want to see Relay in
-            action, book a 20-minute call. No sales deck — just a live walkthrough
-            and your questions.
+            If you&apos;re organizing a sport event, or if you&apos;re a
+            recruiter or professor who wants to know more — drop me an email.
+            No sales deck, just a direct conversation.
           </p>
         </FadeIn>
 
@@ -42,14 +42,12 @@ export function Contact() {
           <div className="flex flex-col sm:flex-row gap-4 justify-center mb-6">
             {/* Primary CTA */}
             <a
-              href={siteConfig.CALENDLY_URL}
-              target="_blank"
-              rel="noopener noreferrer"
+              href={siteConfig.MAILTO_URL}
               className="inline-flex items-center justify-center gap-2.5 rounded-full bg-cyan px-8 py-4 text-base font-semibold text-navy hover:bg-cyan-400 transition-colors shadow-lg shadow-cyan/20"
-              aria-label="Book a 20-minute demo call via Calendly"
+              aria-label="Send Alex Strazzieri an email about Relay"
             >
-              <CalendarIcon />
-              Book a 20-min call
+              <MailIcon />
+              Get in touch
             </a>
 
             {/* WhatsApp */}
@@ -80,13 +78,7 @@ export function Contact() {
 
         <FadeIn delay={200}>
           <p className="text-slate-600 text-sm">
-            Or email directly:{" "}
-            <a
-              href={`mailto:${siteConfig.EMAIL}`}
-              className="text-slate-400 hover:text-cyan underline underline-offset-2 transition-colors"
-            >
-              {siteConfig.EMAIL}
-            </a>
+            {siteConfig.EMAIL}
           </p>
         </FadeIn>
       </div>
@@ -94,7 +86,7 @@ export function Contact() {
   );
 }
 
-function CalendarIcon() {
+function MailIcon() {
   return (
     <svg
       width="18"
@@ -107,10 +99,8 @@ function CalendarIcon() {
       strokeLinejoin="round"
       aria-hidden="true"
     >
-      <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
-      <line x1="16" y1="2" x2="16" y2="6" />
-      <line x1="8" y1="2" x2="8" y2="6" />
-      <line x1="3" y1="10" x2="21" y2="10" />
+      <rect x="2" y="4" width="20" height="16" rx="2" />
+      <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
     </svg>
   );
 }

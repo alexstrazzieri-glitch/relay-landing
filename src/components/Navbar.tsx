@@ -58,12 +58,10 @@ export function Navbar() {
         {/* CTA */}
         <div className="flex items-center gap-3">
           <a
-            href={siteConfig.CALENDLY_URL}
-            target="_blank"
-            rel="noopener noreferrer"
+            href={siteConfig.MAILTO_URL}
             className="hidden sm:inline-flex items-center gap-2 rounded-full bg-cyan px-5 py-2 text-sm font-semibold text-navy hover:bg-cyan-400 transition-colors"
           >
-            Book a demo
+            Get in touch
           </a>
           {/* Mobile hamburger */}
           <button
@@ -108,12 +106,10 @@ export function Navbar() {
             ))}
             <li>
               <a
-                href={siteConfig.CALENDLY_URL}
-                target="_blank"
-                rel="noopener noreferrer"
+                href={siteConfig.MAILTO_URL}
                 className="inline-flex items-center gap-2 rounded-full bg-cyan px-5 py-2.5 text-sm font-semibold text-navy hover:bg-cyan-400 transition-colors"
               >
-                Book a demo
+                Get in touch
               </a>
             </li>
           </ul>

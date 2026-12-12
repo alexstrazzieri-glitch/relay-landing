@@ -51,13 +51,11 @@ export function Footer() {
               </li>
               <li>
                 <a
-                  href={siteConfig.CALENDLY_URL}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href={siteConfig.MAILTO_URL}
                   className="text-slate-500 hover:text-slate-300 text-sm transition-colors"
-                  aria-label="Book a demo call"
+                  aria-label="Get in touch"
                 >
-                  Book a call
+                  Get in touch
                 </a>
               </li>
             </ul>
