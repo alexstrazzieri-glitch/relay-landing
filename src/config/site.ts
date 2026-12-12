@@ -1,8 +1,9 @@
+const EMAIL = "alex.strazzieri@gmail.com";
+
 export const siteConfig = {
-  MAILTO_URL: "mailto:alex.strazzieri@gmail.com?subject=Relay%20%E2%80%93%20inquiry",
-  WHATSAPP_URL: "https://wa.me/39XXXXXXXXXX",
+  MAILTO_URL: `mailto:${EMAIL}?subject=${encodeURIComponent("Relay – inquiry")}`,
   LINKEDIN_URL: "https://www.linkedin.com/in/alex-strazzieri-543174259",
-  EMAIL: "alex.strazzieri@gmail.com",
+  EMAIL,
   SITE_URL: "https://relay-landing-lovat.vercel.app",
   SITE_NAME: "Relay",
   SITE_DESCRIPTION:

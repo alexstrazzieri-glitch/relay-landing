@@ -29,17 +29,6 @@ export function Footer() {
               </li>
               <li>
                 <a
-                  href={siteConfig.WHATSAPP_URL}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-slate-500 hover:text-slate-300 text-sm transition-colors"
-                  aria-label="WhatsApp"
-                >
-                  WhatsApp
-                </a>
-              </li>
-              <li>
-                <a
                   href={siteConfig.LINKEDIN_URL}
                   target="_blank"
                   rel="noopener noreferrer"
