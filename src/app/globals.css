@@ -1,26 +1,88 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* ── Custom Design System ──────────────────────────────────── */
+
+@theme {
+  /* Colors */
+  --color-navy:     #0A0F1E;
+  --color-navy-900: #060C18;
+  --color-navy-800: #0D1526;
+  --color-navy-700: #152035;
+  --color-navy-600: #1E2F4A;
+  --color-cyan:     #00B4D8;
+  --color-cyan-400: #22D3EE;
+  --color-cyan-600: #0096B5;
+  --color-cyan-900: #083344;
+  --color-slate-50:  #F8FAFC;
+  --color-slate-100: #F1F5F9;
+  --color-slate-200: #E2E8F0;
+  --color-slate-300: #CBD5E1;
+  --color-slate-400: #94A3B8;
+  --color-slate-500: #64748B;
+  --color-slate-600: #475569;
+  --color-slate-700: #334155;
+  --color-slate-800: #1E293B;
+  --color-slate-900: #0F172A;
+
+  /* Animations */
+  --animate-fade-up:   fadeUp 0.65s ease-out forwards;
+  --animate-fade-in:   fadeIn 0.65s ease-out forwards;
+  --animate-pulse-dot: pulseDot 2s ease-in-out infinite;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans:    var(--font-inter);
+  --font-display: var(--font-space-grotesk);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+/* ── Keyframes ─────────────────────────────────────────────── */
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(28px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes pulseDot {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.4; }
+}
+
+/* ── Base ──────────────────────────────────────────────────── */
+
+:root {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
   }
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ── Focus styles ──────────────────────────────────────────── */
+
+:focus-visible {
+  outline: 2px solid #00B4D8;
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* ── Smooth scroll offset for sticky nav ──────────────────── */
+
+[id] {
+  scroll-margin-top: 72px;
 }
